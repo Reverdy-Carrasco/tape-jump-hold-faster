@@ -1,0 +1,11 @@
+{
+  "about": "In tape mode, holding shift and an arrow repeats the jump those keys make when tapped. It changes no place of the firmware and needs the base.",
+  "name": "tape-jump-hold",
+  "version": 2,
+  "interface": 1,
+  "build": "build_tape_jump_hold",
+  "sources": ["tape-jump-hold/src/tape_jump_hold.cpp", "tape-jump-hold/src/tape_jump_hold_card.s"],
+  "works_with": [], "serves": [], "exports": [], "pictures": [],
+  "card": {"level": 4, "frame": "tjh_frame", "pick": null, "pictures": false, "input": "tjh_input", "folders": [], "asks": []},
+  "marks": [], "named": true, "sum": true, "path": null
+}

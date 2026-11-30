@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="600" height="480" fill="none" stroke="#111111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- the hops: one for each repeat, the last one landing -->
+  <path d="M16 40C18 23 34 23 36 40" stroke="#3C6087" stroke-width="2.2" stroke-dasharray="0.1 4.2"/>
+  <path d="M36 40C38 21 54 21 56 40" stroke="#3C6087" stroke-width="2.2"/>
+  <path d="M56 40C58 19 74 19 76 40" stroke="#3C6087" stroke-width="2.2"/>
+  <path d="M76 40C78 17 94 17 95.4 33" stroke="#3C6087" stroke-width="2.2"/>
+  <circle cx="96" cy="39" r="4.2" fill="#E52817" stroke="none"/>
+  <!-- the tape and its bars -->
+  <path d="M6 46H114M6 58H114"/>
+  <path d="M16 46V58M36 46V58M56 46V58M76 46V58"/>
+  <path d="M96 46V58" stroke="#E52817" stroke-width="1.8"/>
+  <path d="M26 50V54M46 50V54M66 50V54M86 50V54M106 50V54" stroke="#cdcdc8" stroke-width="1"/>
+  <!-- the two arrow keys, the right one held -->
+  <rect x="39" y="68" width="19" height="19" rx="3"/>
+  <path d="M53.5 77.5H44M47.5 74L44 77.5L47.5 81"/>
+  <mask id="m"><rect x="60" y="64" width="26" height="28" fill="#fff" stroke="none"/><path d="M66.5 77.5H76M72.500 74L76 77.5L72.500 81" stroke="#000" stroke-width="1.9"/></mask>
+  <rect x="62" y="68" width="19" height="19" rx="3" fill="#111111" mask="url(#m)"/>
+</svg>
