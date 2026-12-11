@@ -2,7 +2,7 @@
 
 A pack for [open-field](https://github.com/LaP0573/open-field) on the OP-1 Field (OS 1.7.3). In tape mode, hold **shift + left arrow** or **shift + right arrow** to keep jumping, as if you were tapping the keys. A single tap works as before.
 
-- The first repeat comes after 400 ms, then one every 150 ms. Change `FIRST_MS` and `NEXT_MS` in `src/tape_jump_hold.cpp`.
+- The first repeat comes after 300 ms, then one every 100 ms. Change `FIRST_MS` and `NEXT_MS` in `src/tape_jump_hold.cpp`.
 - Releasing the arrow or shift stops it, as does leaving the tape, a page of a pack or of the base, the power popup or disk mode. Press the arrow again to start over.
 - The other arrow takes over when pressed.
 

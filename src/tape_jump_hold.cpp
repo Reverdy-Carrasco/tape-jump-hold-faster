@@ -21,7 +21,7 @@ typedef unsigned char u8;
 
 enum { KEY_LEFT = 36, KEY_RIGHT = 37, MODE_TAPE = 2, SCREEN_BASE = 77 };   // 77: the screen the base shows pages on
 enum { PRESSED = 127 };                                 // the value of a button's press in a key record
-enum { FIRST_MS = 400, NEXT_MS = 150 };                 // the wait before the first repeat, and between repeats
+enum { FIRST_MS = 300, NEXT_MS = 100 };                 // the wait before the first repeat, and between repeats
 enum { LOG_LINES = 32 };                                // the most lines written in one start
 
 #ifdef OP1F_HOST
